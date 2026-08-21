@@ -4,20 +4,32 @@ import About from "./components/About/About";
 import Skills from "./components/Skills/Skills";
 import Projects from "./components/Projects/Projects";
 import Education from "./components/Education/Education";
+import Certifications from "./components/Certifications/Certifications";
+import Achievements from "./components/Achievements/Achievements";
 import Contact from "./components/Contact/Contact";
 import Footer from "./components/Footer/Footer";
-import Certifications from "./components/Certifications/Certifications";
+
 function App() {
   return (
     <>
       <Navbar />
+
       <Hero />
+
       <About />
+
       <Skills />
+
       <Projects />
+
       <Education />
+
       <Certifications />
+
+      <Achievements />
+
       <Contact />
+
       <Footer />
     </>
   );

@@ -1,36 +1,44 @@
 import { motion } from "framer-motion";
 import {
   FaGraduationCap,
-  FaCode,
-  FaCertificate,
-  FaRocket,
+  FaJava,
+  FaBriefcase,
+  FaLaptopCode,
 } from "react-icons/fa";
 
 function Achievements() {
   const achievements = [
     {
+      year: "2026",
       icon: <FaGraduationCap />,
-      title: "B.Tech in Computer Science Engineering",
+      title: "B.Tech in Computer Science & Engineering",
+      organization: "Jagannath University",
       description:
-        "Completed B.Tech in Computer Science Engineering from Jagannath University, Delhi NCR, with 80.86% and First Division.",
+        "Completed B.Tech (CSE) with 80.86%, achieving First Division.",
     },
     {
-      icon: <FaCertificate />,
-      title: "NPTEL Java Certification",
+      year: "2025",
+      icon: <FaJava />,
+      title: "NPTEL Programming in Java",
+      organization: "IIT Kharagpur • NPTEL",
       description:
-        "Earned an Elite certificate in Programming in Java through NPTEL in 2025 with a score of 68%.",
+        "Successfully completed the 12-week Programming in Java course and earned an Elite certificate with a score of 68%.",
     },
     {
-      icon: <FaCode />,
-      title: "Full-Stack Project Development",
+      year: "2025",
+      icon: <FaBriefcase />,
+      title: "Software Engineering Job Simulation",
+      organization: "JPMorgan Chase & Co. • Forage",
       description:
-        "Built full-stack applications including CareerMate AI and YojanaSetu using modern frontend, backend, database and AI technologies.",
+        "Completed a practical software engineering job simulation involving real-world development tasks and engineering workflows.",
     },
     {
-      icon: <FaRocket />,
-      title: "Live Project Deployment",
+      year: "2026",
+      icon: <FaLaptopCode />,
+      title: "Full-Stack & AI Projects",
+      organization: "CareerMate AI • YojanaSetu",
       description:
-        "Successfully deployed full-stack projects and made them accessible through live web applications.",
+        "Built and deployed full-stack applications using React, Node.js, Express, MongoDB and AI technologies to solve real-world problems.",
     },
   ];
 
@@ -42,59 +50,75 @@ function Achievements() {
       <div className="max-w-7xl mx-auto px-6">
 
         {/* Heading */}
-
         <motion.div
           initial={{ opacity: 0, y: 40 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
-          transition={{ duration: 0.8 }}
-          className="text-center mb-20"
+          transition={{ duration: 0.7 }}
+          className="text-center"
         >
-          <p className="text-blue-400 uppercase tracking-widest font-semibold">
-            Achievements
+          <p className="text-blue-400 font-semibold tracking-wider">
+            ACHIEVEMENTS
           </p>
 
-          <h2 className="text-5xl font-bold mt-4">
-            Highlights
+          <h2 className="text-5xl font-bold mt-3">
+            Milestones & Achievements
           </h2>
 
-          <p className="text-slate-400 mt-6 max-w-3xl mx-auto text-lg leading-8">
-            A few highlights from my academic journey, certifications
-            and software development experience.
+          <p className="text-slate-400 mt-6 max-w-3xl mx-auto leading-8">
+            A collection of academic milestones, professional experiences,
+            certifications and projects that represent my growth as a
+            software developer.
           </p>
         </motion.div>
 
         {/* Achievement Cards */}
-
-        <div className="grid md:grid-cols-2 gap-8">
-
+        <div className="grid md:grid-cols-2 gap-8 mt-16">
           {achievements.map((achievement, index) => (
-
             <motion.div
               key={index}
-              initial={{ opacity: 0, y: 40 }}
+              initial={{ opacity: 0, y: 50 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
-              transition={{ delay: index * 0.15 }}
+              transition={{
+                duration: 0.6,
+                delay: index * 0.15,
+              }}
               className="group bg-slate-900 border border-slate-800 rounded-3xl p-8 hover:border-blue-500 hover:-translate-y-2 transition-all duration-300"
             >
+              <div className="flex items-start gap-6">
 
-              <div className="w-16 h-16 rounded-2xl bg-slate-800 flex items-center justify-center text-3xl text-blue-400 group-hover:bg-blue-600 group-hover:text-white transition-all duration-300">
-                {achievement.icon}
+                {/* Icon */}
+                <div className="w-16 h-16 shrink-0 rounded-2xl bg-blue-500/10 border border-blue-500/20 flex items-center justify-center text-blue-400 text-2xl group-hover:bg-blue-500 group-hover:text-white transition-all duration-300">
+                  {achievement.icon}
+                </div>
+
+                <div className="flex-1">
+
+                  {/* Year */}
+                  <span className="inline-block text-blue-400 font-semibold text-sm mb-3">
+                    {achievement.year}
+                  </span>
+
+                  {/* Title */}
+                  <h3 className="text-2xl font-bold text-white leading-tight">
+                    {achievement.title}
+                  </h3>
+
+                  {/* Organization */}
+                  <p className="text-blue-300 mt-3 font-medium">
+                    {achievement.organization}
+                  </p>
+
+                  {/* Description */}
+                  <p className="text-slate-400 mt-4 leading-7">
+                    {achievement.description}
+                  </p>
+
+                </div>
               </div>
-
-              <h3 className="text-2xl font-bold mt-6">
-                {achievement.title}
-              </h3>
-
-              <p className="text-slate-400 mt-4 leading-8">
-                {achievement.description}
-              </p>
-
             </motion.div>
-
           ))}
-
         </div>
 
       </div>
