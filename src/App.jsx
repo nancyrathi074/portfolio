@@ -6,7 +6,7 @@ import Projects from "./components/Projects/Projects";
 import Education from "./components/Education/Education";
 import Contact from "./components/Contact/Contact";
 import Footer from "./components/Footer/Footer";
-
+import Certifications from "./components/Certifications/Certifications";
 function App() {
   return (
     <>
@@ -16,6 +16,7 @@ function App() {
       <Skills />
       <Projects />
       <Education />
+      <Certifications />
       <Contact />
       <Footer />
     </>

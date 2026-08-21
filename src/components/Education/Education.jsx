@@ -61,11 +61,12 @@ function Education() {
                   <FaUniversity className="text-3xl text-blue-400 mb-3" />
 
                   <h4 className="font-semibold">
-                    University
+                  University
                   </h4>
 
                   <p className="text-slate-400 mt-2">
-                    Your University Name
+                    Jagannath University 
+                    <p>Delhi</p>
                   </p>
                 </div>
 
@@ -88,7 +89,7 @@ function Education() {
                   </h4>
 
                   <p className="text-slate-400 mt-2">
-                    Add Your CGPA
+                    8.09/10
                   </p>
 
                 </div>

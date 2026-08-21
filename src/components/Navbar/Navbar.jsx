@@ -5,13 +5,15 @@ function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
 
   const navLinks = [
-    "Home",
-    "About",
-    "Skills",
-    "Projects",
-    "Contact",
-  ];
-
+  "Home",
+  "About",
+  "Skills",
+  "Projects",
+  "Education",
+  "Certifications",
+  "Achievements",
+  "Contact",
+];
   return (
     <nav className="fixed top-0 left-0 w-full z-50 bg-slate-900/80 backdrop-blur-md border-b border-slate-800">
       <div className="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">

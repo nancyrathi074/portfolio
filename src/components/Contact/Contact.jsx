@@ -3,7 +3,8 @@ import {
   FaEnvelope,
   FaGithub,
   FaLinkedin,
-  FaPhoneAlt,
+  FaMapMarkerAlt,
+  FaPaperPlane,
 } from "react-icons/fa";
 
 function Contact() {
@@ -12,123 +13,212 @@ function Contact() {
       id="contact"
       className="bg-slate-900 text-white py-24"
     >
-      <div className="max-w-6xl mx-auto px-6">
+      <div className="max-w-7xl mx-auto px-6">
+
+        {/* Heading */}
 
         <motion.div
           initial={{ opacity: 0, y: 40 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
-          transition={{ duration: 0.7 }}
-          className="text-center"
+          transition={{ duration: 0.8 }}
+          className="text-center mb-20"
         >
-          <p className="text-blue-400 font-semibold">
-            CONTACT
+          <p className="text-blue-400 uppercase tracking-widest font-semibold">
+            Contact
           </p>
 
-          <h2 className="text-5xl font-bold mt-3">
+          <h2 className="text-5xl font-bold mt-4">
             Let's Connect
           </h2>
 
-          <p className="text-slate-400 mt-6 max-w-2xl mx-auto">
-            I'm currently looking for Software Engineer opportunities.
-            Feel free to reach out for collaborations or job opportunities.
+          <p className="text-slate-400 mt-6 max-w-2xl mx-auto text-lg leading-8">
+            I'm open to Java Developer, Full Stack Developer and
+            Software Engineer opportunities. Feel free to reach out
+            if you'd like to discuss an opportunity or collaboration.
           </p>
         </motion.div>
 
-        <div className="grid md:grid-cols-2 gap-8 mt-16">
+        <div className="grid lg:grid-cols-2 gap-12">
 
-          <div className="space-y-6">
+          {/* Contact Information */}
 
-            <div className="bg-slate-800 p-6 rounded-2xl flex items-center gap-5 border border-slate-700 hover:border-blue-500 transition">
-              <FaEnvelope className="text-3xl text-blue-500" />
-              <div>
-                <h3 className="font-semibold">Email</h3>
-                <p className="text-slate-400">
-                  nancyrathi074@gmail.com
-                </p>
-              </div>
-            </div>
-
-            <div className="bg-slate-800 p-6 rounded-2xl flex items-center gap-5 border border-slate-700 hover:border-blue-500 transition">
-              <FaLinkedin className="text-3xl text-blue-500" />
-              <div>
-                <h3 className="font-semibold">LinkedIn</h3>
-                <a
-                  href="https://linkedin.com/in/nancyrathee"
-                  target="_blank"
-                  rel="noreferrer"
-                  className="text-slate-400 hover:text-blue-400"
-                >
-                  linkedin.com/in/nancyrathee
-                </a>
-              </div>
-            </div>
-
-            <div className="bg-slate-800 p-6 rounded-2xl flex items-center gap-5 border border-slate-700 hover:border-blue-500 transition">
-              <FaGithub className="text-3xl text-blue-500" />
-              <div>
-                <h3 className="font-semibold">GitHub</h3>
-                <a
-                  href="https://github.com/YOUR_GITHUB_USERNAME"
-                  target="_blank"
-                  rel="noreferrer"
-                  className="text-slate-400 hover:text-blue-400"
-                >
-                  github.com/YOUR_GITHUB_USERNAME
-                </a>
-              </div>
-            </div>
-
-            <div className="bg-slate-800 p-6 rounded-2xl flex items-center gap-5 border border-slate-700 hover:border-blue-500 transition">
-              <FaPhoneAlt className="text-3xl text-blue-500" />
-              <div>
-                <h3 className="font-semibold">Availability</h3>
-                <p className="text-slate-400">
-                  Open to Full-Time Opportunities
-                </p>
-              </div>
-            </div>
-
-          </div>
-
-          <div className="bg-slate-800 rounded-2xl p-8 border border-slate-700">
-
-            <h3 className="text-2xl font-bold mb-6">
-              Send a Message
+          <motion.div
+            initial={{ opacity: 0, x: -40 }}
+            whileInView={{ opacity: 1, x: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.8 }}
+          >
+            <h3 className="text-3xl font-bold mb-8">
+              Get In Touch
             </h3>
 
-            <form className="space-y-5">
+            <div className="space-y-5">
 
-              <input
-                type="text"
-                placeholder="Your Name"
-                className="w-full bg-slate-900 rounded-xl p-4 outline-none border border-slate-700 focus:border-blue-500"
-              />
+              {/* Email */}
 
-              <input
-                type="email"
-                placeholder="Your Email"
-                className="w-full bg-slate-900 rounded-xl p-4 outline-none border border-slate-700 focus:border-blue-500"
-              />
+              <a
+                href="mailto:nancyrathi074@gmail.com"
+                className="flex items-center gap-5 bg-slate-800 border border-slate-700 rounded-2xl p-6 hover:border-blue-500 hover:-translate-y-1 transition-all duration-300"
+              >
+                <div className="w-14 h-14 rounded-xl bg-slate-900 flex items-center justify-center">
+                  <FaEnvelope className="text-2xl text-blue-400" />
+                </div>
 
-              <textarea
-                rows="5"
-                placeholder="Your Message"
-                className="w-full bg-slate-900 rounded-xl p-4 outline-none border border-slate-700 focus:border-blue-500 resize-none"
-              ></textarea>
+                <div>
+                  <p className="text-sm text-slate-400">
+                    Email
+                  </p>
+
+                  <p className="font-semibold mt-1">
+                    nancyrathi074@gmail.com
+                  </p>
+                </div>
+              </a>
+
+              {/* LinkedIn */}
+
+              <a
+                href="https://www.linkedin.com/in/nancyrathee"
+                target="_blank"
+                rel="noreferrer"
+                className="flex items-center gap-5 bg-slate-800 border border-slate-700 rounded-2xl p-6 hover:border-blue-500 hover:-translate-y-1 transition-all duration-300"
+              >
+                <div className="w-14 h-14 rounded-xl bg-slate-900 flex items-center justify-center">
+                  <FaLinkedin className="text-2xl text-blue-400" />
+                </div>
+
+                <div>
+                  <p className="text-sm text-slate-400">
+                    LinkedIn
+                  </p>
+
+                  <p className="font-semibold mt-1">
+                    linkedin.com/in/nancyrathee
+                  </p>
+                </div>
+              </a>
+
+              {/* GitHub */}
+
+              <a
+                href="https://github.com/nancyrathi074"
+                target="_blank"
+                rel="noreferrer"
+                className="flex items-center gap-5 bg-slate-800 border border-slate-700 rounded-2xl p-6 hover:border-blue-500 hover:-translate-y-1 transition-all duration-300"
+              >
+                <div className="w-14 h-14 rounded-xl bg-slate-900 flex items-center justify-center">
+                  <FaGithub className="text-2xl text-blue-400" />
+                </div>
+
+                <div>
+                  <p className="text-sm text-slate-400">
+                    GitHub
+                  </p>
+
+                  <p className="font-semibold mt-1">
+                    github.com/nancyrathi074
+                  </p>
+                </div>
+              </a>
+
+              {/* Location */}
+
+              <div className="flex items-center gap-5 bg-slate-800 border border-slate-700 rounded-2xl p-6">
+                <div className="w-14 h-14 rounded-xl bg-slate-900 flex items-center justify-center">
+                  <FaMapMarkerAlt className="text-2xl text-blue-400" />
+                </div>
+
+                <div>
+                  <p className="text-sm text-slate-400">
+                    Location
+                  </p>
+
+                  <p className="font-semibold mt-1">
+                    Delhi NCR, India
+                  </p>
+                </div>
+              </div>
+
+            </div>
+          </motion.div>
+
+          {/* Contact Form */}
+
+          <motion.div
+            initial={{ opacity: 0, x: 40 }}
+            whileInView={{ opacity: 1, x: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.8 }}
+            className="bg-slate-800 border border-slate-700 rounded-3xl p-8 md:p-10"
+          >
+            <h3 className="text-3xl font-bold">
+              Send Me a Message
+            </h3>
+
+            <p className="text-slate-400 mt-3">
+              Have an opportunity or question? I'd love to hear from you.
+            </p>
+
+            <form
+              action="mailto:nancyrathi074@gmail.com"
+              method="POST"
+              encType="text/plain"
+              className="mt-8 space-y-5"
+            >
+              <div>
+                <label className="block text-sm text-slate-300 mb-2">
+                  Name
+                </label>
+
+                <input
+                  type="text"
+                  name="Name"
+                  placeholder="Your Name"
+                  required
+                  className="w-full bg-slate-900 border border-slate-700 rounded-xl px-5 py-4 outline-none focus:border-blue-500 transition"
+                />
+              </div>
+
+              <div>
+                <label className="block text-sm text-slate-300 mb-2">
+                  Email
+                </label>
+
+                <input
+                  type="email"
+                  name="Email"
+                  placeholder="Your Email"
+                  required
+                  className="w-full bg-slate-900 border border-slate-700 rounded-xl px-5 py-4 outline-none focus:border-blue-500 transition"
+                />
+              </div>
+
+              <div>
+                <label className="block text-sm text-slate-300 mb-2">
+                  Message
+                </label>
+
+                <textarea
+                  name="Message"
+                  rows="6"
+                  placeholder="Write your message..."
+                  required
+                  className="w-full bg-slate-900 border border-slate-700 rounded-xl px-5 py-4 outline-none focus:border-blue-500 transition resize-none"
+                />
+              </div>
 
               <button
-                className="bg-blue-600 hover:bg-blue-700 transition px-8 py-3 rounded-xl font-semibold"
+                type="submit"
+                className="w-full flex items-center justify-center gap-3 bg-blue-600 hover:bg-blue-700 px-6 py-4 rounded-xl font-semibold transition"
               >
+                <FaPaperPlane />
                 Send Message
               </button>
-
             </form>
-
-          </div>
+          </motion.div>
 
         </div>
-
       </div>
     </section>
   );
