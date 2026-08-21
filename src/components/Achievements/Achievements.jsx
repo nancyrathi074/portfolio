@@ -62,7 +62,7 @@ function Achievements() {
           </p>
 
           <h2 className="text-5xl font-bold mt-3">
-            Milestones & Achievements
+             Achievements
           </h2>
 
           <p className="text-slate-400 mt-6 max-w-3xl mx-auto leading-8">
